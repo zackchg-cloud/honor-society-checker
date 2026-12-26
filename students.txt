@@ -1,0 +1,7 @@
+Alex 90 342 Junior
+Jordan 60 198 Sophomore
+Taylor 105 399 Senior
+Morgan 36 140 Masters
+Casey 30 105 Doctorate
+Riley 120 444 Senior
+Jamie 45 153 Freshman
